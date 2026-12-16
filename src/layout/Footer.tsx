@@ -15,7 +15,7 @@ export const Footer = () => {
             <img
               src={logoUrl}
               alt="Krishna Associates"
-              className="h-14 w-auto"
+              className="w-full max-w-[260px] h-auto"
             />
             <p className="mt-5 text-sm text-ink-600 leading-relaxed">
               {footer.brandParagraph}

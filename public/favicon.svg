@@ -1,7 +1,35 @@
 <svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-  <rect width="64" height="64" rx="14" fill="#0E3D37"/>
-  <g transform="translate(10,10)">
-    <path d="M6 26 C 6 12, 20 4, 36 6 C 28 10, 24 16, 24 26 C 24 16, 16 12, 6 26 Z" fill="#3EB7A7"/>
-    <circle cx="20" cy="12" r="5" fill="#F59E42"/>
+  <rect width="64" height="64" rx="14" fill="#FFFFFF" />
+  <g transform="translate(5.5, 9.5) scale(0.176)">
+    <!-- Document + K body fill -->
+    <path
+      d="M 6 247 L 6 28 Q 6 5 29 5 L 87 5 L 128 47 L 128 85 L 197 5 L 297 5 L 173 137 L 276 247 L 160 247 L 113 196 L 94 215 L 94 247 Z"
+      fill="#FFFFFF"
+    />
+    <!-- Bright teal bottom-right leg wedge -->
+    <polygon points="159,148 254,246 160,246 114,196" fill="#01B1A4" />
+    <!-- Amber top-right accent -->
+    <polygon points="287,8 253,8 219,55" fill="#F7A01E" />
+    <!-- Folded page corner -->
+    <polygon points="87,5 87,47 128,47" fill="#01B1A4" />
+    <!-- Document lines -->
+    <rect x="29" y="67" width="75" height="8" rx="2" fill="#011642" />
+    <rect x="29" y="91" width="75" height="8" rx="2" fill="#011642" />
+    <rect x="29" y="115" width="55" height="8" rx="2" fill="#011642" />
+    <!-- Checkmark -->
+    <path
+      d="M 32 141 L 81 165 L 200 74 L 82 195 Z"
+      fill="#006A5D"
+    />
+    <!-- Fold crease outline -->
+    <polyline points="87,5 87,47 128,47" fill="none" stroke="#011642" stroke-width="5.5" stroke-linejoin="round" />
+    <!-- Main outer K-document outline -->
+    <path
+      d="M 6 247 L 6 28 Q 6 5 29 5 L 87 5 L 128 47 L 128 85 L 197 5 L 297 5 L 173 137 L 276 247 L 160 247 L 113 196 L 94 215 L 94 247 Z"
+      fill="none"
+      stroke="#011642"
+      stroke-width="6"
+      stroke-linejoin="round"
+    />
   </g>
 </svg>
