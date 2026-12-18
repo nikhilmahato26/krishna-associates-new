@@ -9,7 +9,7 @@ export const heroSlides: HeroSlide[] = [
     eyebrow: 'Trusted Tax & GST Partner',
     title: 'Financial clarity, without the paperwork stress.',
     subtitle:
-      'From GST Registration and Return Filing to Income Tax and Mutual Funds, one dependable partner for every financial decision.',
+      'From GST Registration, Return Filing and Income Tax to Mutual Funds, one dependable partner for every financial decision.',
     image: '/images/hero/hero-1.png',
   },
   {

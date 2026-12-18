@@ -7,7 +7,7 @@
  */
 export const footer = {
   brandParagraph:
-    'At Krishna Associates, we believe every client deserves clear advice and dependable service. From GST Registration and Return Filing to Income Tax and Mutual Fund solutions, we focus on accuracy, transparency and long-term trust in every service we provide.',
+    'At Krishna Associates, we believe every client deserves clear advice and dependable service. From GST Registration, Return Filing and Income Tax to Mutual Fund solutions, we focus on accuracy, transparency and long-term trust in every service we provide.',
 
   navHeading: 'Explore Krishna Associates',
 
