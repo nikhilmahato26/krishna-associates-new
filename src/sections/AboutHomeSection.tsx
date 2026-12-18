@@ -76,10 +76,10 @@ export const AboutHomeSection = () => {
               />
             </div>
 
-            {/* Accent card — echoes the "5+ Years" ribbon from the current site */}
+            {/* Accent card — echoes the "7+ Years" ribbon from the current site */}
             <div className="hidden md:block absolute -bottom-6 -left-6 rounded-2xl bg-brand-700 text-white p-6 shadow-[var(--shadow-lift)] max-w-[220px]">
               <p className="text-3xl font-semibold font-[var(--font-display)] leading-none">
-                5+ Years
+                7+ Years
               </p>
               <p className="mt-1.5 text-sm text-white/80">
                 Serving individuals & businesses across India

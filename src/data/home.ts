@@ -49,7 +49,7 @@ export const aboutHome = {
  * Sits below the About checklist.
  */
 export const stats: Stat[] = [
-  { value: '5+', label: 'Years Of Experience' },
+  { value: '7+', label: 'Years Of Experience' },
   { value: '1200+', label: 'ITR Filed' },
   { value: '200+', label: 'GST Registrations' },
   { value: '500+', label: 'Happy Clients' },
@@ -73,6 +73,6 @@ export const trustBadges: TrustBadge[] = [
   {
     icon: 'UserCheck',
     title: 'Experienced Professionals',
-    description: '5+ Years of Professional Experience',
+    description: '7+ Years of Professional Experience',
   },
 ];
