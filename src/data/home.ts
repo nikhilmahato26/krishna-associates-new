@@ -50,9 +50,9 @@ export const aboutHome = {
  */
 export const stats: Stat[] = [
   { value: '7+', label: 'Years Of Experience' },
-  { value: '1200+', label: 'ITR Filed' },
-  { value: '200+', label: 'GST Registrations' },
-  { value: '500+', label: 'Happy Clients' },
+  { value: '1800+', label: 'ITR Filed' },
+  { value: '450+', label: 'GST Registrations' },
+  { value: '1500+', label: 'Happy Clients' },
 ];
 
 /**
