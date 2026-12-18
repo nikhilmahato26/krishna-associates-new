@@ -13,5 +13,5 @@ export const footer = {
 
   hoursHeading: 'Business Hours',
 
-  copyright: '© 2021 Krishna Associates. All Rights Reserved.',
+  copyright: '© 2025 Krishna Associates. All Rights Reserved.',
 } as const;
