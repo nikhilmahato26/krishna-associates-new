@@ -3,8 +3,7 @@ export type ServiceSlug =
   | 'gst-return-filing'
   | 'income-tax-return'
   | 'salary-itr-1'
-  | 'mutual-fund'
-  | 'insurance';
+  | 'mutual-fund';
 
 export interface FAQItem {
   question: string;

@@ -9,7 +9,7 @@ export const heroSlides: HeroSlide[] = [
     eyebrow: 'Trusted Tax & GST Partner',
     title: 'Financial clarity, without the paperwork stress.',
     subtitle:
-      'From GST Registration and Income Tax to Mutual Funds and Insurance, one dependable partner for every financial decision.',
+      'From GST Registration and Return Filing to Income Tax and Mutual Funds, one dependable partner for every financial decision.',
     image: '/images/hero/hero-1.png',
   },
   {
@@ -35,10 +35,10 @@ export const heroSlides: HeroSlide[] = [
 export const aboutHome = {
   eyebrow: 'About Krishna Associates',
   heading: 'Your Trusted Tax & GST Partner',
-  body: 'At Krishna Associates, we specialize in GST Registration, Income Tax, Mutual Fund, and Insurance services. Our focus is to provide accurate, transparent and hassle-free financial solutions with professional guidance, ensuring complete peace of mind for individuals and businesses.',
+  body: 'At Krishna Associates, we specialize in GST Registration, GST Return Filing, Income Tax, and Mutual Fund services. Our focus is to provide accurate, transparent and hassle-free financial solutions with professional guidance, ensuring complete peace of mind for individuals and businesses.',
   checklist: [
-    'GST & Income Tax',
-    'Mutual Fund & Insurance Solutions',
+    'GST Registration & Return Filing',
+    'Income Tax & Mutual Fund Solutions',
     'Trusted Financial Guidance',
   ],
   ctaLabel: 'Get Free Consultation',

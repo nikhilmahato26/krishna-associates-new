@@ -11,7 +11,7 @@ export const ContactPage = () => {
     <>
       <SEO
         title="Contact Us"
-        description="Get in touch with Krishna Associates for GST, Income Tax, Mutual Fund and Insurance services. Call, WhatsApp or send us an enquiry."
+        description="Get in touch with Krishna Associates for GST Registration, GST Return Filing, Income Tax, and Mutual Fund services. Call, WhatsApp or send us an enquiry."
         path="/contact"
       />
 

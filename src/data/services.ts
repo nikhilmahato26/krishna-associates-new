@@ -17,6 +17,16 @@ export const services: Service[] = [
     whatsappMessage: 'Hello Krishna Associates, I need GST Registration service.',
   },
   {
+    slug: 'gst-return-filing',
+    title: 'GST Return Filing',
+    short:
+      'Timely GSTR-1 & GSTR-3B return filing with ITC reconciliation and ongoing compliance support.',
+    long: 'We handle monthly and quarterly GST return filings including GSTR-1, GSTR-3B, and input tax credit (ITC) reconciliation so you never miss a due date. From invoice matching to late fee and notice assistance, our team keeps your business GST-compliant without the paperwork stress.',
+    icon: 'FileCheck2',
+    image: '/images/services/gst-return-filing.jpg',
+    whatsappMessage: 'Hello Krishna Associates, I need GST Return Filing service.',
+  },
+  {
     slug: 'income-tax-return',
     title: 'Income Tax Return',
     short:
@@ -85,16 +95,6 @@ export const services: Service[] = [
     icon: 'LineChart',
     image: '/images/services/mutual-fund.png',
     whatsappMessage: 'Hello Krishna Associates, I need Mutual Fund advisory service.',
-  },
-  {
-    slug: 'insurance',
-    title: 'Insurance',
-    short:
-      'Life, health and general insurance policies matched to your family and business needs.',
-    long: 'From term life and health cover to general and business insurance, we help you compare options and pick policies that actually protect what matters, without the jargon or the upsell.',
-    icon: 'ShieldCheck',
-    image: '/images/services/insurance.png',
-    whatsappMessage: 'Hello Krishna Associates, I need Insurance advisory service.',
   },
 ];
 

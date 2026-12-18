@@ -11,7 +11,7 @@ export const ServicesPage = () => {
     <>
       <SEO
         title="Services"
-        description="Explore Krishna Associates' full range of services: GST Registration, Income Tax, Mutual Fund, and Insurance solutions."
+        description="Explore Krishna Associates' full range of services: GST Registration, GST Return Filing, Income Tax, and Mutual Fund solutions."
         path="/services"
       />
 

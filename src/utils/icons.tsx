@@ -5,7 +5,6 @@ import {
   Handshake,
   LineChart,
   Receipt,
-  ShieldCheck,
   UserCheck,
   Zap,
   Circle,
@@ -28,7 +27,6 @@ const iconRegistry: Record<string, React.ComponentType<LucideProps>> = {
   Handshake,
   LineChart,
   Receipt,
-  ShieldCheck,
   UserCheck,
   Zap,
 };

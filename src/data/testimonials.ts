@@ -33,7 +33,7 @@ export const testimonials: Testimonial[] = [
   {
     name: 'Amit Desai',
     role: 'IT Consultant, Vadodara',
-    quote: 'I reached out for health insurance advice. Unlike others who just try to upsell, they genuinely analyzed my family needs and suggested a perfect cover. Very trustworthy.',
+    quote: 'They handle our monthly GST return filings and ITC reconciliation seamlessly. Reminders are always on time, and we never have to worry about missed deadlines or late fees.',
     rating: 5,
   },
   {

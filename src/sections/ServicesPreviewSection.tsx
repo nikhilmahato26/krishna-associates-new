@@ -12,7 +12,7 @@ export const ServicesPreviewSection = () => {
       <div className="container-page">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
           <SectionHeader
-            eyebrow="Everything you need: from GST to Insurance."
+            eyebrow="Everything you need: from GST to Mutual Funds."
             heading="Our Services"
             subtitle="Four focused services, delivered by experts who handle filings every day. Pick what you need."
           />
